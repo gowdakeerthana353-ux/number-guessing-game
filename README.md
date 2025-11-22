@@ -21,7 +21,7 @@ number-guessing-game/
 
 How to Run locally:
 1. Clone the repository:
-   git clone
+   git clone https://github.com/gowdakeerthana353-ux/number-guessing-game.git
 2. Open the project folder:
    cd number-guessing-game
 3. Run the game:
